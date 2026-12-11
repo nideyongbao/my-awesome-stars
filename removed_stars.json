@@ -119,5 +119,43 @@
       "classified_at": "2025-12-31T10:09:09.049800Z",
       "legacy_reasoning": "仓库聚焦提示词库与开发经验，定位为“vibecoding 工作站”，核心用途是驱动 AI Agent 进行代码生成与任务自动化，符合 AI-App-Agent 的智能体规划与提示工程场景。"
     }
+  },
+  "991939049": {
+    "github_id": 991939049,
+    "name": "alibaba/ROLL",
+    "url": "https://github.com/alibaba/ROLL",
+    "category_id": "training-rl-posttraining",
+    "vault_category": "Domain-训练框架",
+    "removed_at": "2026-12-11T13:37:22.399820Z",
+    "reason": "missing_from_visible_stars",
+    "last_entry": {
+      "github_id": 991939049,
+      "name": "alibaba/ROLL",
+      "url": "https://github.com/alibaba/ROLL",
+      "clone_url": "https://github.com/alibaba/ROLL.git",
+      "description": "An Efficient and User-Friendly Scaling Library for Reinforcement Learning with Large Language Models",
+      "stars": 3467,
+      "language": "Python",
+      "topics": [
+        "agentic",
+        "rlhf",
+        "rlvr"
+      ],
+      "default_branch": "main",
+      "archived": false,
+      "fork": false,
+      "size_kb": 137828,
+      "pushed_at": "2026-12-10T01:19:16Z",
+      "updated_at": "2026-12-10T06:08:58Z",
+      "category_id": "training-rl-posttraining",
+      "category": "Training-RL-PostTraining (RLHF、RLVR、PPO、DPO、GRPO、奖励系统与后训练框架)",
+      "vault_category": "Domain-训练框架",
+      "confidence": "unknown",
+      "reasoning": "由历史分类按 2026-07-30 Vault taxonomy 审计迁移；原始理由保存在 legacy_reasoning。",
+      "classification_source": "legacy_migration",
+      "first_seen_at": "2025-12-31T10:14:47.995987Z",
+      "classified_at": "2025-12-31T10:14:47.995987Z",
+      "legacy_reasoning": "仓库定位是面向大模型的强化学习扩展库，核心关键词为 RLHF/RLVR，直接对应强化学习系统层。"
+    }
   }
 }
